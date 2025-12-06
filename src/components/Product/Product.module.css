@@ -1,0 +1,112 @@
+section {
+  display: flex;
+  flex-wrap: wrap;        /* allow items to wrap into new rows */
+  justify-content: center; /* center items in each row */
+  gap: 0.7rem;              /* spacing between cards */
+  width: 100%;  
+  background-color: #E3E6E6;
+            /* full width */
+}
+
+/* card container */
+.card__container {
+  flex: 1 1 200px;        /* responsive: min 200px, grow to fill */
+  max-width: 350px;       /* limit max width per card */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0.2rem;
+  padding: 1rem;
+  
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.card__container img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* rating section */
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* button styling */
+.button {
+  background-color: white;
+  color: #111;
+  padding: 7px 50px;
+  border-radius: 999px; /* large value makes pill shape */
+  border: 0.2px solid #7188a1;
+  background-color: white;
+  cursor: pointer;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.button:hover {
+  background-color: yellow;
+  color: black;
+}
+/* flex part */
+.product_flexed{
+  box-shadow: none;
+  height: auto;
+  display: flex;
+  gap: 50px;
+  width: 100%;
+}
+
+.product_flexed h4{
+  padding: 20px 0px;
+
+}
+
+.product_flexed .button{
+  display: block;
+  position: static;
+  width: 250px;
+  margin-right: 40px;
+ border-radius: 999px;
+
+
+}
+
+
+
+
+
+@media screen and (max-width:768px){
+  .product_flexed{
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.product_flexed .flex11{
+  display: flex;
+}
+
+.product_flexed .flex11 a{
+  width: 100px !important;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.product_flexed {
+  max-width: 800px;
+  background-color: #c4cfd4;
+}
+.product_flexed  img{
+  max-width: 300px;
+  
+}
+.product_flexed .product_content{
+  margin-left: 170px;
+  background-color: #e7e4e4;
+}

@@ -1,0 +1,27 @@
+.carousel__img {
+  position: relative;
+  width: 100%;
+  height: 400px;   /* set a fixed height */
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.carousel__img img {
+  width: 100%;
+  height: auto;        /* match container height */
+  object-fit: cover;   /* crop/scale nicely */
+  display: block;
+}
+/* Mobile */
+@media (max-width: 768px) {
+  .carousel__img {
+    height: 200px;   /* smaller height */
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .carousel__img {
+    height: 400px;   /* bigger hero banner */
+  }
+}

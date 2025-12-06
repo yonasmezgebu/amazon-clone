@@ -1,0 +1,259 @@
+* {
+  margin: 0;
+  padding: 0;
+ 
+}
+
+.fixed{
+  position: sticky;
+  top: 0; 
+   z-index: 100;
+} 
+
+
+/* Container */
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #232F3E;
+  color: white;
+  padding: 8px 12px;
+  height: 60px;
+  width: 100%;
+  overflow-x: auto;       /* allow horizontal scroll */
+  overflow-y: hidden;     /* no vertical scroll */
+  -ms-overflow-style: none;  /* IE/Edge hide scrollbar */
+  scrollbar-width: none;     /* Firefox hide scrollbar */
+}
+.header__container::-webkit-scrollbar {
+  display: none;          /* Chrome/Safari hide scrollbar */
+}
+
+/* Logo */
+.logo__container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo__container img {
+  height: 40px;
+  object-fit: contain;
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 4px;
+  transition: border 0.2s ease-in-out;
+}
+.logo__container img:hover {
+  border: 3px solid #fff;
+}
+
+/* Delivery section */
+.delivery {
+  display: flex;
+  align-items: center;
+  color: #d6d6d6;
+  margin-left: 10px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: border 0.2s ease-in-out;
+}
+.delivery:hover {
+  border: 3px solid #fff;
+}
+.delivery p {
+  font-size: 14px;
+  margin: 0;
+  color: #ccc;
+}
+.delivery span {
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Search bar */
+.search {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  margin: 0 15px;
+  max-width: 700px;
+  border-radius: 6px;
+  transition: box-shadow 0.2s ease-in-out;
+}
+.search:hover {
+  box-shadow: 0 0 6px 2px rgba(255, 255, 255, 0.8);
+}
+.search select {
+  height: 40px;
+  border: none;
+  padding: 0 8px;
+  background-color: #f3f3f3;
+  border-radius: 4px 0 0 4px;
+  font-size: 16px;
+}
+.search input {
+  flex: 1;
+  height: 40px;
+  border: none;
+  padding: 0 10px;
+  font-size: 16px;
+}
+.search input:focus {
+  outline: none;
+  box-shadow: 0 0 6px 2px rgba(254, 189, 105, 0.9);
+}
+.search svg {
+  background-color: #A9176F;
+  height: 40px;
+  width: 45px;
+  padding: 8px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+/* Right side links */
+.order__container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.order__container a {
+  color: white;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: border 0.2s ease-in-out;
+}
+.order__container a:hover {
+  border: 3px solid #fff;
+}
+
+/* Language selector */
+.language {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: border 0.2s ease-in-out;
+}
+.language:hover {
+  border: 3px solid #fff;
+}
+.language img {
+  width: 25px;
+  height: 18px;
+}
+.language select {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Cart */
+.cart {
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: border 0.2s ease-in-out;
+}
+.cart:hover {
+  border: 3px solid #fff;
+}
+.cart span {
+  position: absolute;
+  top: 0;
+  left: 20px;
+  font-weight: bold;
+  color: #febd69;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .header__container {
+    width: 100%;
+    height: auto;
+    padding: 8px 12px;
+  }
+
+  .search {
+    display: flex;
+    min-width: 500px; /* force horizontal scroll */
+  }
+
+  .order__container {
+    gap: 10px;
+    min-width: 300px;
+  }
+
+  .logo__container img {
+    height: 30px;
+  }
+
+  .lower__container {
+    height: auto;
+    padding: 0 12px;
+  }
+}
+
+/* lower header */
+.lower__container {
+  display: flex;
+  align-items: center;
+  background-color: #3f689a; /* Amazon dark header */
+  padding: 0 20px;
+  height: 40px;
+  width: 100%; /* always full width */
+  overflow-x: auto; /* allow horizontal scroll */
+  overflow-y: hidden;
+  scrollbar-width: none; /* hide scrollbar in Firefox */
+  -ms-overflow-style: none; /* hide scrollbar in IE/Edge */
+}
+
+.lower__container::-webkit-scrollbar {
+  display: none; /* hide scrollbar in Chrome/Safari */
+}
+
+.lower__container a {
+  flex: 0 0 auto; /* prevent shrinking */
+  display: flex;
+  align-items: center;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  margin-right: 15px;
+  padding: 6px 8px;
+  border: 2px solid transparent;
+  border-radius: 2px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.lower__container a:hover {
+  border-color: #fff; /* white rectangle */
+  background-color: rgba(255, 255, 255, 0.1); /* subtle hover bg */
+}
+
+.lower__container a p {
+  margin-left: 4px;
+}
+
+/* Extra smart property: smooth scrolling */
+.lower__container {
+  scroll-behavior: smooth;
+  cursor: grab; /* hint that user can drag/scroll */
+}
+.lower__container:active {
+  cursor: grabbing;
+}
